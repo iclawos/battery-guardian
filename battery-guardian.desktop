@@ -1,0 +1,10 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=电池守护大师
+Comment=Battery maintenance and charge control for Fujitsu laptops
+Exec=/home/jackliao/桌面/battery-guardian/battery-guardian.sh
+Icon=battery-full-charging
+Terminal=false
+Categories=Utility;Hardware;Settings;
+X-GNOME-Autostart-enabled=true
